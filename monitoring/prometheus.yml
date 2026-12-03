@@ -1,0 +1,21 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: auth
+    dns_sd_configs:
+      - names:
+          - auth-service
+        type: A
+        port: 8000
+
+  - job_name: favorites
+    dns_sd_configs:
+      - names:
+          - favorites-service
+        type: A
+        port: 8000
+
+  - job_name: cadvisor
+    static_configs:
+      - targets: ["cadvisor:8080"]

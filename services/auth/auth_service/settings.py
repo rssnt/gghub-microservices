@@ -6,8 +6,8 @@ SECRET_KEY = os.getenv("DJANGO_SECRET_KEY", "local-auth-service")
 JWT_SECRET = os.getenv("JWT_SECRET", "local-jwt-secret-change-me")
 DEBUG = os.getenv("DEBUG", "false").lower() == "true"
 ALLOWED_HOSTS = ["*"]
-INSTALLED_APPS = ["django.contrib.auth", "django.contrib.contenttypes", "rest_framework", "api"]
-MIDDLEWARE = ["django.middleware.security.SecurityMiddleware", "django.middleware.common.CommonMiddleware"]
+INSTALLED_APPS = ["django_prometheus", "django.contrib.auth", "django.contrib.contenttypes", "rest_framework", "api"]
+MIDDLEWARE = ["django_prometheus.middleware.PrometheusBeforeMiddleware", "django.middleware.security.SecurityMiddleware", "django.middleware.common.CommonMiddleware", "django_prometheus.middleware.PrometheusAfterMiddleware"]
 ROOT_URLCONF = "auth_service.urls"
 WSGI_APPLICATION = "auth_service.wsgi.application"
 DATABASES = {"default": dj_database_url.config(default=os.getenv("DATABASE_URL", f"sqlite:///{BASE_DIR / 'db.sqlite3'}"))}
