@@ -1,160 +1,160 @@
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:18:12 -0600] "GET /metrics HTTP/1.1" 200 27620 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:18:27 -0600] "GET /metrics HTTP/1.1" 200 27620 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:18:42 -0600] "GET /metrics HTTP/1.1" 200 27617 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:18:57 -0600] "GET /metrics HTTP/1.1" 200 27620 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:19:12 -0600] "GET /metrics HTTP/1.1" 200 27620 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:19:27 -0600] "GET /metrics HTTP/1.1" 200 27619 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:19:42 -0600] "GET /metrics HTTP/1.1" 200 27619 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:19:57 -0600] "GET /metrics HTTP/1.1" 200 27619 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:20:12 -0600] "GET /metrics HTTP/1.1" 200 27636 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:20:27 -0600] "GET /metrics HTTP/1.1" 200 27637 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:20:42 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:20:57 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:21:12 -0600] "GET /metrics HTTP/1.1" 200 27640 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:21:27 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:21:42 -0600] "GET /metrics HTTP/1.1" 200 27640 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:21:57 -0600] "GET /metrics HTTP/1.1" 200 27640 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:22:12 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:22:27 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:22:42 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:22:57 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:23:12 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:23:27 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:23:42 -0600] "GET /metrics HTTP/1.1" 200 27640 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:23:57 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:24:12 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:24:27 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:24:42 -0600] "GET /metrics HTTP/1.1" 200 27640 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:24:57 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:25:12 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:25:27 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:25:42 -0600] "GET /metrics HTTP/1.1" 200 27637 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:25:57 -0600] "GET /metrics HTTP/1.1" 200 27640 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:26:12 -0600] "GET /metrics HTTP/1.1" 200 27653 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:26:27 -0600] "GET /metrics HTTP/1.1" 200 27654 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:26:42 -0600] "GET /metrics HTTP/1.1" 200 27654 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:26:57 -0600] "GET /metrics HTTP/1.1" 200 27653 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:27:12 -0600] "GET /metrics HTTP/1.1" 200 27652 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:27:27 -0600] "GET /metrics HTTP/1.1" 200 27654 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:27:42 -0600] "GET /metrics HTTP/1.1" 200 27640 "-" "Prometheus/3.16.0"
-auth-service-1  | 172.18.0.4 - - [03/Dec/2026:17:27:57 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.002,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.002,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/auth/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-gateway-1       | {"time":"2026-12-03T23:08:22+00:00","remote_addr":"172.18.0.1","request":"GET /api/favorites/health/ HTTP/1.1","status":200,"body_bytes_sent":15,"request_time":0.001,"http_user_agent":"curl/8.5.0"}
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:18:11 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:18:26 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:18:41 -0600] "GET /metrics HTTP/1.1" 200 21828 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:18:56 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:19:11 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:19:26 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:19:41 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:19:56 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:20:11 -0600] "GET /metrics HTTP/1.1" 200 21827 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:20:26 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:20:41 -0600] "GET /metrics HTTP/1.1" 200 21827 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:20:56 -0600] "GET /metrics HTTP/1.1" 200 21828 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:21:11 -0600] "GET /metrics HTTP/1.1" 200 21828 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:21:26 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:21:41 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:21:56 -0600] "GET /metrics HTTP/1.1" 200 21828 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:22:11 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:22:26 -0600] "GET /metrics HTTP/1.1" 200 21827 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:22:41 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:22:56 -0600] "GET /metrics HTTP/1.1" 200 21843 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:23:11 -0600] "GET /metrics HTTP/1.1" 200 21841 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:23:26 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:23:41 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:23:56 -0600] "GET /metrics HTTP/1.1" 200 21828 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:24:11 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:24:26 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:24:41 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:24:56 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:25:11 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:25:26 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:25:41 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:25:56 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:26:11 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:26:26 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:26:41 -0600] "GET /metrics HTTP/1.1" 200 21828 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:26:56 -0600] "GET /metrics HTTP/1.1" 200 21830 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:27:11 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:27:26 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:27:41 -0600] "GET /metrics HTTP/1.1" 200 21828 "-" "Prometheus/3.16.0"
-favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:27:56 -0600] "GET /metrics HTTP/1.1" 200 21829 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:18:15 -0600] "GET /metrics HTTP/1.1" 200 27917 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:18:30 -0600] "GET /metrics HTTP/1.1" 200 27916 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:18:45 -0600] "GET /metrics HTTP/1.1" 200 27916 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:19:00 -0600] "GET /metrics HTTP/1.1" 200 27915 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:19:15 -0600] "GET /metrics HTTP/1.1" 200 27916 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:19:30 -0600] "GET /metrics HTTP/1.1" 200 27918 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:19:45 -0600] "GET /metrics HTTP/1.1" 200 27932 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:20:00 -0600] "GET /metrics HTTP/1.1" 200 27934 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:20:15 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:20:30 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:20:45 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:21:00 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:21:15 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:21:30 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:21:45 -0600] "GET /metrics HTTP/1.1" 200 27937 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:22:00 -0600] "GET /metrics HTTP/1.1" 200 27937 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:22:15 -0600] "GET /metrics HTTP/1.1" 200 27937 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:22:30 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:22:45 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:23:00 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:23:15 -0600] "GET /metrics HTTP/1.1" 200 27937 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:23:30 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:23:45 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:24:00 -0600] "GET /metrics HTTP/1.1" 200 27951 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:24:15 -0600] "GET /metrics HTTP/1.1" 200 27951 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:24:30 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:24:45 -0600] "GET /metrics HTTP/1.1" 200 27951 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:25:00 -0600] "GET /metrics HTTP/1.1" 200 27951 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:25:15 -0600] "GET /metrics HTTP/1.1" 200 27951 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:25:30 -0600] "GET /metrics HTTP/1.1" 200 27951 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:25:45 -0600] "GET /metrics HTTP/1.1" 200 27948 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:26:00 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:26:15 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:26:30 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:26:45 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:27:00 -0600] "GET /metrics HTTP/1.1" 200 27949 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:27:15 -0600] "GET /metrics HTTP/1.1" 200 27948 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:27:30 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:27:45 -0600] "GET /metrics HTTP/1.1" 200 27949 "-" "Prometheus/3.16.0"
-favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:28:00 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:40:45 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:41:00 -0600] "GET /metrics HTTP/1.1" 200 27949 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:41:15 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:41:30 -0600] "GET /metrics HTTP/1.1" 200 27949 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:41:45 -0600] "GET /metrics HTTP/1.1" 200 27949 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:42:00 -0600] "GET /metrics HTTP/1.1" 200 27949 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:42:15 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:42:30 -0600] "GET /metrics HTTP/1.1" 200 27934 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:42:45 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:43:00 -0600] "GET /metrics HTTP/1.1" 200 27934 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:43:15 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:43:30 -0600] "GET /metrics HTTP/1.1" 200 27934 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:43:45 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:44:00 -0600] "GET /metrics HTTP/1.1" 200 27934 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:44:15 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:44:30 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:44:45 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:45:00 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:45:15 -0600] "GET /metrics HTTP/1.1" 200 27933 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:45:30 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:40:56 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:41:11 -0600] "GET /metrics HTTP/1.1" 200 21849 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:41:26 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:41:41 -0600] "GET /metrics HTTP/1.1" 200 21849 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:41:56 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:42:11 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:42:26 -0600] "GET /metrics HTTP/1.1" 200 21849 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:42:41 -0600] "GET /metrics HTTP/1.1" 200 21849 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:42:56 -0600] "GET /metrics HTTP/1.1" 200 21849 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:43:11 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:43:26 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:43:41 -0600] "GET /metrics HTTP/1.1" 200 21849 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:43:56 -0600] "GET /metrics HTTP/1.1" 200 21849 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:44:11 -0600] "GET /metrics HTTP/1.1" 200 21847 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:44:26 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:44:41 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:44:56 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:45:11 -0600] "GET /metrics HTTP/1.1" 200 21849 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:45:26 -0600] "GET /metrics HTTP/1.1" 200 21847 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:45:41 -0600] "GET /metrics HTTP/1.1" 200 21847 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:45:56 -0600] "GET /metrics HTTP/1.1" 200 21847 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:46:11 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:46:26 -0600] "GET /metrics HTTP/1.1" 200 21849 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:46:41 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:46:56 -0600] "GET /metrics HTTP/1.1" 200 21849 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:47:11 -0600] "GET /metrics HTTP/1.1" 200 21848 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:47:26 -0600] "GET /metrics HTTP/1.1" 200 21847 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:47:41 -0600] "GET /metrics HTTP/1.1" 200 21862 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:47:56 -0600] "GET /metrics HTTP/1.1" 200 21862 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:48:11 -0600] "GET /metrics HTTP/1.1" 200 21862 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:48:26 -0600] "GET /metrics HTTP/1.1" 200 21863 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:48:41 -0600] "GET /metrics HTTP/1.1" 200 21862 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:48:56 -0600] "GET /metrics HTTP/1.1" 200 21862 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:49:11 -0600] "GET /metrics HTTP/1.1" 200 21863 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:49:26 -0600] "GET /metrics HTTP/1.1" 200 21863 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:49:41 -0600] "GET /metrics HTTP/1.1" 200 21862 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:45:45 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:46:00 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:46:15 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:46:30 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:46:45 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:47:00 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:47:15 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:47:30 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:47:45 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:48:00 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:48:15 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:48:30 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:48:45 -0600] "GET /metrics HTTP/1.1" 200 27936 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:49:00 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:49:15 -0600] "GET /metrics HTTP/1.1" 200 27935 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:49:30 -0600] "GET /metrics HTTP/1.1" 200 27933 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:49:45 -0600] "GET /metrics HTTP/1.1" 200 27934 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:50:00 -0600] "GET /metrics HTTP/1.1" 200 27933 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:50:15 -0600] "GET /metrics HTTP/1.1" 200 27948 "-" "Prometheus/3.16.0"
+favorites-service-2  | 172.18.0.4 - - [03/Dec/2026:17:50:30 -0600] "GET /metrics HTTP/1.1" 200 27950 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:49:56 -0600] "GET /metrics HTTP/1.1" 200 21860 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:50:11 -0600] "GET /metrics HTTP/1.1" 200 21863 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:50:26 -0600] "GET /metrics HTTP/1.1" 200 21863 "-" "Prometheus/3.16.0"
+favorites-service-1  | 172.18.0.4 - - [03/Dec/2026:17:50:41 -0600] "GET /metrics HTTP/1.1" 200 21862 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:40:57 -0600] "GET /metrics HTTP/1.1" 200 27652 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:41:12 -0600] "GET /metrics HTTP/1.1" 200 27637 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:41:27 -0600] "GET /metrics HTTP/1.1" 200 27637 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:41:42 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:41:57 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:42:12 -0600] "GET /metrics HTTP/1.1" 200 27652 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:42:27 -0600] "GET /metrics HTTP/1.1" 200 27652 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:42:42 -0600] "GET /metrics HTTP/1.1" 200 27653 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:42:57 -0600] "GET /metrics HTTP/1.1" 200 27653 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:43:12 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:43:27 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:43:42 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:43:57 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:44:12 -0600] "GET /metrics HTTP/1.1" 200 27650 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:44:27 -0600] "GET /metrics HTTP/1.1" 200 27652 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:44:42 -0600] "GET /metrics HTTP/1.1" 200 27653 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:44:57 -0600] "GET /metrics HTTP/1.1" 200 27653 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:45:12 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:45:27 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:45:42 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:45:57 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:46:12 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:46:27 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:46:42 -0600] "GET /metrics HTTP/1.1" 200 27637 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:46:57 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:47:12 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:47:27 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:47:42 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:47:57 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:48:12 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:48:27 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:48:42 -0600] "GET /metrics HTTP/1.1" 200 27637 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:48:57 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:49:12 -0600] "GET /metrics HTTP/1.1" 200 27636 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:49:27 -0600] "GET /metrics HTTP/1.1" 200 27637 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:49:42 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:49:57 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:50:12 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:50:27 -0600] "GET /metrics HTTP/1.1" 200 27639 "-" "Prometheus/3.16.0"
+auth-service-1       | 172.18.0.4 - - [03/Dec/2026:17:50:42 -0600] "GET /metrics HTTP/1.1" 200 27638 "-" "Prometheus/3.16.0"
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0000\u0000�\u0001\u0000\u0000�\u0003\u0000k\u0011�p���a\u001A��ՄT�=I3�","status":400,"body_bytes_sent":158,"request_time":0.058,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0002\u0000�\u0001\u0000\u0000�\u0003\u0002k\u0011�p�Oνpb���p��4","status":400,"body_bytes_sent":158,"request_time":0.058,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0003\u0000�\u0001\u0000\u0000�\u0003\u0003k\u0011�p\u0000��\u0005v�\t��d��\u0014\\\b�7i毾ᒁG\u000BL\u0000\u0000��\u0014�(�0�L�`�M�a�v���w��̨�\u0013�\u0010�\u0011�\u0003\u0000J�\u0004\u0000K�%�-�\u0005\u0000L�&�.�J�^�K�_�t���u��\u0000I�\u0001\u0000G�\u0002\u0000H\u0000N\u0000M�","status":400,"body_bytes_sent":158,"request_time":0.058,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0001\u0000�\u0001\u0000\u0000�\u0003\u0001k\u0011�p:t�6�$��y�Hf��c�b�)�3Қ�M��m\u0000\u0000�\u0000Y�\u0015�\u0016\u0000X\u0000O\u0000R\u0000Q\u0000P\u0000S\u0000V\u0000U\u0000T\u0000�\u0000�\u0000�\u0000�\u0000)\u0000&\u0000*\u0000'\u0000+\u0000(\u0000#\u0000\u001F\u0000\"\u0000\u001E\u0000%\u0000!\u0000$\u0000 \u0000\u0000����\u0000�\u0000�\u0000�����\u0000�\u0000�\u0000�����\u0000��d�j�e�k��������̫\u0000,\u0000�\u0000�\u0000�\u0000b\u0000a\u0000`\u0000d\u0000\b\u0000\u0006\u0000\u0003\u0001\u0000\u0000\u0016\u0000","status":400,"body_bytes_sent":158,"request_time":0.000,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0002\u0000�\u0001\u0000\u0000�\u0003\u0002k\u0011�p��\u0010*\u0012Pؖ�8\b�wj#!,�\u001B>A\u001C�J��.�\u0000\u0000�\u0000Y�\u0015�\u0016\u0000X\u0000O\u0000R\u0000Q\u0000P\u0000S\u0000V\u0000U\u0000T\u0000�\u0000�\u0000�\u0000�\u0000)\u0000&\u0000*\u0000'\u0000+\u0000(\u0000#\u0000\u001F\u0000\"\u0000\u001E\u0000%\u0000!\u0000$\u0000 \u0000\u0000����\u0000�\u0000�\u0000�����\u0000�\u0000�\u0000�����\u0000��d�j�e�k��������̫\u0000,\u0000�\u0000�\u0000�\u0000b\u0000a\u0000`\u0000d\u0000\b\u0000\u0006\u0000\u0003\u0001\u0000\u0000\u0016\u0000","status":400,"body_bytes_sent":158,"request_time":0.000,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0000\u0000�\u0001\u0000\u0000�\u0003\u0000k\u0011�p>���\u0001�\u001D�]g��%Aˌ=ǀ\u001Em�\u001C_~�\u0003\u0000\u0000�\u0000Y�\u0015�\u0016\u0000X\u0000O\u0000R\u0000Q\u0000P\u0000S\u0000V\u0000U\u0000T\u0000�\u0000�\u0000�\u0000�\u0000)\u0000&\u0000*\u0000'\u0000+\u0000(\u0000#\u0000\u001F\u0000\"\u0000\u001E\u0000%\u0000!\u0000$\u0000 \u0000\u0000����\u0000�\u0000�\u0000�����\u0000�\u0000�\u0000�����\u0000��d�j�e�k��������̫\u0000,\u0000�\u0000�\u0000�\u0000b\u0000a\u0000`\u0000d\u0000\b\u0000\u0006\u0000\u0003\u0001\u0000","status":400,"body_bytes_sent":158,"request_time":0.000,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0003\u0000�\u0001\u0000\u0000�\u0003\u0003k\u0011�p","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0001\u0000�\u0001\u0000\u0000�\u0003\u0001k\u0011�p�e�����U���G\u0015�_{�\fF��)����J�\u0000\u0000z\u0000�\u0000�\u0000�\u0000�\u0000�\u0000�\u0000��h�n�i�o��������̮\u0000.\u0000�\u0000�\u0000�\u0000|\u0000","status":400,"body_bytes_sent":158,"request_time":0.000,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0000\u0000�\u0001\u0000\u0000�\u0003\u0000k\u0011�p֦ohŇ+\u001D�h5�","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0002\u0000�\u0001\u0000\u0000�\u0003\u0002k\u0011�p\u0004w�\u001C��y�y�o�X��\u001D�?��\u0018�'��&ا\u0000\u0000z\u0000�\u0000�\u0000�\u0000�\u0000�\u0000�\u0000��h�n�i�o��������̮\u0000.\u0000�\u0000�\u0000�\u0000|\u0000","status":400,"body_bytes_sent":158,"request_time":0.000,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:24+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0003\u0000�\u0001\u0000\u0000�\u0003\u0003k\u0011�p�F\b\u0002�as�=�F��%\u00021q�H�\u0015\u0011#��.e�\u0000\u0000z\u0000�\u0000�\u0000�\u0000�\u0000�\u0000�\u0000��h�n�i�o��������̮\u0000.\u0000�\u0000�\u0000�\u0000|\u0000","status":400,"body_bytes_sent":158,"request_time":0.000,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0000\u0000i\u0001\u0000\u0000e\u0003\u0003U\u001C��random1random2random3random4\u0000\u0000\f\u0000/\u0000","status":400,"body_bytes_sent":158,"request_time":0.002,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0000\u0000�\u0001\u0000\u0000�\u0003\u0000k\u0011��}�2֤�@�}_�<\u001D\u0003A�\u0013\u0014��\u001D�_��-n\u0000\u0000�\u0000\u001D\u0000\u001C����\u0000c\u0000e\u0000\u0011\u0000r\u0000\u0013\u0000s\u00002\u0000@\u0000�\u0000t\u00008\u0000j\u0000��B�V�C�W\u0000D\u0000���\u0000�\u0000���\u0000\u0012\u0000f\u0000�\u0000�\u0000�\u0000���\u0000�\u0000�\u0000���\u0000��f�l�g�m��������̭\u0000-\u0000�\u0000�\u0000�\u0000\u0014\u0000w\u0000\u0016\u0000x\u00003\u0000g����\u0000�\u0000y\u00009\u0000k\u0001\u0000","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0003\u0000�\u0001\u0000\u0000�\u0003\u0003k\u0011���\u0003����\u0002\u001A��\u0019t\">�#�{k�=��f","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0002\u0000�\u0001\u0000\u0000�\u0003\u0002k\u0011�������#r\u001A�k7��Ӣ�sĮ��tlUD��\u001E\u0000\u0000�\u0000\u001D\u0000\u001C����\u0000c\u0000e\u0000\u0011\u0000r\u0000\u0013\u0000s\u00002\u0000@\u0000�\u0000t\u00008\u0000j\u0000��B�V�C�W\u0000D\u0000���\u0000�\u0000���\u0000\u0012\u0000f\u0000�\u0000�\u0000�\u0000���\u0000�\u0000�\u0000���\u0000��f�l�g�m��������̭\u0000-\u0000�\u0000�\u0000�\u0000\u0014\u0000w\u0000\u0016\u0000x\u00003\u0000g����\u0000�\u0000y\u00009\u0000k\u0001\u0000\u0000\u0016\u0000\u000B\u0000\u0002\u0001\u0000\u0000","status":400,"body_bytes_sent":158,"request_time":0.002,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0001\u0000�\u0001\u0000\u0000�\u0003\u0001k\u0011��3J�\u0013ϧ'S��ـ�c#��f̌�[4X�Wܙ\u0000\u0000�\u0000\u001D\u0000\u001C����\u0000c\u0000e\u0000\u0011\u0000r\u0000\u0013\u0000s\u00002\u0000@\u0000�\u0000t\u00008\u0000j\u0000��B�V�C�W\u0000D\u0000���\u0000�\u0000���\u0000\u0012\u0000f\u0000�\u0000�\u0000�\u0000���\u0000�\u0000�\u0000���\u0000��f�l�g�m��������̭\u0000-\u0000�\u0000�\u0000�\u0000\u0014\u0000w\u0000\u0016\u0000x\u00003\u0000g����\u0000�\u0000y\u00009\u0000k\u0001\u0000\u0000\u0016\u0000\u000B\u0000\u0002\u0001\u0000\u0000","status":400,"body_bytes_sent":158,"request_time":0.002,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0001\u0000�\u0001\u0000\u0000�\u0003\u0003e�>�\t��r��b7,1R�M.{�Ж��f�h\u001C6���\u0000\u0000�\u00003\u00009\u00005\u0000/�,�0\u0000�\u0000�̨̩̪���������+�/\u0000�\u0000����������$�(\u0000k\u0000j�s�w\u0000�\u0000��#�'\u0000g\u0000@�r�v\u0000�\u0000��","status":400,"body_bytes_sent":158,"request_time":0.066,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0001\u0000W\u0001\u0000\u0000S\u0003\u0003k\u0011��G#�3��h�.m��\u001A\u0016b�'\u0000]\u0005n�l�yڮ\u0000\u0000","status":400,"body_bytes_sent":158,"request_time":0.002,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0003\u0000�\u0001\u0000\u0000�\u0003\u0003k\u0011���\u0006o@k�(\bٶ�ޝ�6N&��R-�@�\u0004���\u0000\u0000\u001A\u0013\u0005\u0013\u0004\u0013\u0001\u0013\u0002\u0013\u0003����\u0000�\u0000���������\u0001\u0000\u0000E\u0000\u000B\u0000\u0002\u0001\u0000\u0000+\u0000\u0003\u0002\u0003\u0004\u0000","status":400,"body_bytes_sent":158,"request_time":0.003,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"HEAD / HTTP/1.1","status":200,"body_bytes_sent":0,"request_time":0.001,"http_user_agent":"Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)"}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0000\u0000�\u0001\u0000\u0000�\u0003\u0000k\u0011����`�,�o\u0017��?�]�^�\u000Ejg�L\b�����1\u0000\u0000�����\u0000��D�R�E�S\u0000E\u0000��|\u0000�\u0000��}̪�\u0015\u0000\u0015\u0000�\u0000\u000B\u0000","status":400,"body_bytes_sent":158,"request_time":0.002,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0002\u0000�\u0001\u0000\u0000�\u0003\u0002k\u0011���l�~�T�Rb�m�7�~\u0019A<�\t���i���i\u0000\u0000�����\u0000��D�R�E�S\u0000E\u0000��|\u0000�\u0000��}̪�\u0015\u0000\u0015\u0000�\u0000\u000B\u0000","status":400,"body_bytes_sent":158,"request_time":0.002,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0003\u0000�\u0001\u0000\u0000�\u0003\u0003k\u0011��a\"�s�>�#�,�I���\u0013��\u0002 d\\\u0001\u0002\u0005��\u0005\u0000\u0000�����\u0000��D�R�E�S\u0000E\u0000��|\u0000�\u0000��}̪�\u0015\u0000\u0015\u0000�\u0000\u000B\u0000","status":400,"body_bytes_sent":158,"request_time":0.003,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0001\u0000�\u0001\u0000\u0000�\u0003\u0001k\u0011��!?��X\u0010~�����\u0001GMtڰؔ�WH�[���\u0000\u0000�����\u0000��D�R�E�S\u0000E\u0000��|\u0000�\u0000��}̪�\u0015\u0000\u0015\u0000�\u0000\u000B\u0000","status":400,"body_bytes_sent":158,"request_time":0.003,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0003\u0000�\u0001\u0000\u0000�\u0003\u0003k\u0011��H��,��F���X2� ��\u0000�ޔA����{;r\u0000\u0000�\u0000m\u0000��F�Z�G�[\u0000F\u0000���\u0000�\u0000���\u0000\u001A\u0000\u0018\u0000����������\b�\t�#�����+�","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0001\u0000�\u0001\u0000\u0000�\u0003\u0001k\u0011��\u000B�c��U+\f�����.\bC��9`U��\u000BԒ��\u0000\u0000�\u0000m\u0000��F�Z�G�[\u0000F\u0000���\u0000�\u0000���\u0000\u001A\u0000\u0018\u0000����������\b�\t�#�����+�","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0002\u0000�\u0001\u0000\u0000�\u0003\u0002k\u0011��dh�J�j��\u0007�)�$*�.\f��ҍā�v8\u001F�\u0000\u0000�\u0000m\u0000��F�Z�G�[\u0000F\u0000���\u0000�\u0000���\u0000\u001A\u0000\u0018\u0000����������\b�\t�#�����+�","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0000\u0000�\u0001\u0000\u0000�\u0003\u0000k\u0011��J=kj�$����s�'-a\u001A�\u001DWn�^_\u000B�\u0000\u0000�\u0000m\u0000��F�Z�G�[\u0000F\u0000���\u0000�\u0000���\u0000\u001A\u0000\u0018\u0000����������\b�\t�#�����+�","status":400,"body_bytes_sent":158,"request_time":0.002,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0003\u0000�\u0001\u0000\u0000�\u0003\u0003k\u0011��Y0\f\u001B-ͬ\u001F\u0005�w��\u0016g+x��r�%\u001B�S��-\u0000\u0000��\u0014�(�0�L�`�M�a�v���w��̨�\u0013�\u0010�\u0011�\u0003\u0000J�\u0004\u0000K�%�-�\u0005\u0000L�&�.�J�^�K�_�t���u��\u0000I�\u0001\u0000G�\u0002\u0000H\u0000N\u0000M�","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0001\u0000�\u0001\u0000\u0000�\u0003\u0001k\u0011��G��9��[\u0000���^�ٴ���؄/!�Y��y;\u0000\u0000��\u0014�(�0�L�`�M�a�v���w��̨�\u0013�\u0010�\u0011�\u0003\u0000J�\u0004\u0000K�%�-�\u0005\u0000L�&�.�J�^�K�_�t���u��\u0000I�\u0001\u0000G�\u0002\u0000H\u0000N\u0000M�","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0002\u0000�\u0001\u0000\u0000�\u0003\u0002k\u0011���B�v��m��WIe� ��{�\u001Am\u001B�\u0001\u000Fw\u0007�\f\u0000\u0000��\u0014�(�0�L�`�M�a�v���w��̨�\u0013�\u0010�\u0011�\u0003\u0000J�\u0004\u0000K�%�-�\u0005\u0000L�&�.�J�^�K�_�t���u��\u0000I�\u0001\u0000G�\u0002\u0000H\u0000N\u0000M�","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0000\u0000�\u0001\u0000\u0000�\u0003\u0000k\u0011��i0u\u000F�\u0010�\u000B:ص\u0017R���","status":400,"body_bytes_sent":158,"request_time":0.002,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0003\u0000�\u0001\u0000\u0000�\u0003\u0003k\u0011������x��(&.��\u001Caǌ\u0019��\u0016u\u0006�L6\u0016�R\u0000\u0000�\u0000Y�\u0015�\u0016\u0000X\u0000O\u0000R\u0000Q\u0000P\u0000S\u0000V\u0000U\u0000T\u0000�\u0000�\u0000�\u0000�\u0000)\u0000&\u0000*\u0000'\u0000+\u0000(\u0000#\u0000\u001F\u0000\"\u0000\u001E\u0000%\u0000!\u0000$\u0000 \u0000\u0000����\u0000�\u0000�\u0000�����\u0000�\u0000�\u0000�����\u0000��d�j�e�k��������̫\u0000,\u0000�\u0000�\u0000�\u0000b\u0000a\u0000`\u0000d\u0000\b\u0000\u0006\u0000\u0003\u0001\u0000\u00006\u0000\u000B\u0000\u0002\u0001\u0000\u0000","status":400,"body_bytes_sent":158,"request_time":0.000,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0001\u0000�\u0001\u0000\u0000�\u0003\u0001k\u0011��\u0006�\u0006u���7V\u0013���HVt-g7d������7�\u0000\u0000�\u0000Y�\u0015�\u0016\u0000X\u0000O\u0000R\u0000Q\u0000P\u0000S\u0000V\u0000U\u0000T\u0000�\u0000�\u0000�\u0000�\u0000)\u0000&\u0000*\u0000'\u0000+\u0000(\u0000#\u0000\u001F\u0000\"\u0000\u001E\u0000%\u0000!\u0000$\u0000 \u0000\u0000����\u0000�\u0000�\u0000�����\u0000�\u0000�\u0000�����\u0000��d�j�e�k��������̫\u0000,\u0000�\u0000�\u0000�\u0000b\u0000a\u0000`\u0000d\u0000\b\u0000\u0006\u0000\u0003\u0001\u0000\u0000\u0016\u0000\u000B\u0000\u0002\u0001\u0000\u0000","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0002\u0000�\u0001\u0000\u0000�\u0003\u0002k\u0011�����}�9'�d�p\u000E�\u0016\u0011\u001C�_K�\"h\u001C'\u001A_��\u0000\u0000�\u0000Y�\u0015�\u0016\u0000X\u0000O\u0000R\u0000Q\u0000P\u0000S\u0000V\u0000U\u0000T\u0000�\u0000�\u0000�\u0000�\u0000)\u0000&\u0000*\u0000'\u0000+\u0000(\u0000#\u0000\u001F\u0000\"\u0000\u001E\u0000%\u0000!\u0000$\u0000 \u0000\u0000����\u0000�\u0000�\u0000�����\u0000�\u0000�\u0000�����\u0000��d�j�e�k��������̫\u0000,\u0000�\u0000�\u0000�\u0000b\u0000a\u0000`\u0000d\u0000\b\u0000\u0006\u0000\u0003\u0001\u0000\u0000\u0016\u0000\u000B\u0000\u0002\u0001\u0000\u0000","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0000\u0000�\u0001\u0000\u0000�\u0003\u0000k\u0011��%���H�>��^P��&��KZD��ɴ\u0005)�6�\u0000\u0000�\u0000Y�\u0015�\u0016\u0000X\u0000O\u0000R\u0000Q\u0000P\u0000S\u0000V\u0000U\u0000T\u0000�\u0000�\u0000�\u0000�\u0000)\u0000&\u0000*\u0000'\u0000+\u0000(\u0000#\u0000\u001F\u0000\"\u0000\u001E\u0000%\u0000!\u0000$\u0000 \u0000\u0000����\u0000�\u0000�\u0000�����\u0000�\u0000�\u0000�����\u0000��d�j�e�k��������̫\u0000,\u0000�\u0000�\u0000�\u0000b\u0000a\u0000`\u0000d\u0000\b\u0000\u0006\u0000\u0003\u0001\u0000","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0003\u0000�\u0001\u0000\u0000�\u0003\u0003k\u0011�����","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0001\u0000�\u0001\u0000\u0000�\u0003\u0001k\u0011���{�P\u0003��\u001B�1� �]\f�sA�S�#B�\u0010\u0007R\u0000\u0000z\u0000�\u0000�\u0000�\u0000�\u0000�\u0000�\u0000��h�n�i�o��������̮\u0000.\u0000�\u0000�\u0000�\u0000|\u0000","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0002\u0000�\u0001\u0000\u0000�\u0003\u0002k\u0011��8�\u000B'\u0006pY[��1\u001D��|��m�L`\u0017�\u0016�F��\u0000\u0000z\u0000�\u0000�\u0000�\u0000�\u0000�\u0000�\u0000��h�n�i�o��������̮\u0000.\u0000�\u0000�\u0000�\u0000|\u0000","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}
+gateway-1            | {"time":"2026-12-03T23:38:47+00:00","remote_addr":"172.18.0.1","request":"\u0016\u0003\u0000\u0000�\u0001\u0000\u0000�\u0003\u0000k\u0011��\u0019�\u0019�\u001B\u0000��x�5r|w�h�\u0014_E5ij�{f\b\t\u0000\u0000z\u0000�\u0000�\u0000�\u0000�\u0000�\u0000�\u0000��h�n�i�o��������̮\u0000.\u0000�\u0000�\u0000�\u0000|\u0000","status":400,"body_bytes_sent":158,"request_time":0.001,"http_user_agent":""}

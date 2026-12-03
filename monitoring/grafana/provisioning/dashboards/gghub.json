@@ -28,7 +28,10 @@
           "datasource": {
             "type": "prometheus",
             "uid": "prometheus"
-          }
+          },
+          "range": true,
+          "instant": false,
+          "editorMode": "code"
         }
       ],
       "datasource": {
@@ -54,7 +57,10 @@
           "datasource": {
             "type": "prometheus",
             "uid": "prometheus"
-          }
+          },
+          "range": true,
+          "instant": false,
+          "editorMode": "code"
         }
       ],
       "datasource": {
@@ -80,7 +86,10 @@
           "datasource": {
             "type": "prometheus",
             "uid": "prometheus"
-          }
+          },
+          "range": true,
+          "instant": false,
+          "editorMode": "code"
         }
       ],
       "datasource": {
@@ -106,7 +115,10 @@
           "datasource": {
             "type": "prometheus",
             "uid": "prometheus"
-          }
+          },
+          "range": true,
+          "instant": false,
+          "editorMode": "code"
         }
       ],
       "datasource": {
@@ -132,7 +144,10 @@
           "datasource": {
             "type": "prometheus",
             "uid": "prometheus"
-          }
+          },
+          "range": true,
+          "instant": false,
+          "editorMode": "code"
         }
       ],
       "datasource": {
@@ -158,7 +173,10 @@
           "datasource": {
             "type": "prometheus",
             "uid": "prometheus"
-          }
+          },
+          "range": true,
+          "instant": false,
+          "editorMode": "code"
         }
       ],
       "datasource": {
