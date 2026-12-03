@@ -1,0 +1,47 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Banco de dados local
+db.sqlite3
+db.sqlite3-journal
+
+# Variáveis de ambiente e dados secretos
+.env
+.env.*
+!.env.example
+AGENTS.md
+
+# Arquivos gerados pelo Django
+staticfiles/
+media/
+
+# Dependências e build do React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Cache e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editores
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependências e builds JavaScript
+node_modules/
+dist/
