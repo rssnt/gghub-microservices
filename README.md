@@ -1,465 +1,129 @@
-# GGHub
+# GGHub Cloud
 
-O **GGHub** é uma aplicação web Full Stack desenvolvida para descoberta, organização e avaliação de jogos gratuitos.
+Plataforma de descoberta e organização de jogos gratuitos, construída em **microsserviços** com Docker Compose.
+Atividade final de **Arquiteturas de Computação em Nuvem** (trabalho individual: Rafael de Souza Santos).
 
-O sistema consome dados da API pública **FreeToGame** e permite que usuários cadastrados pesquisem jogos, visualizem informações detalhadas, adicionem jogos aos favoritos e registrem avaliações pessoais.
+> O GGHub nasceu como projeto de outra disciplina (monolito Django + React). Nesta atividade ele foi refatorado:
+> o backend foi dividido em serviços independentes e foram adicionados gateway, alta disponibilidade, monitoramento e observabilidade.
 
-## Projeto publicado
+## 1. Cenário e problema
 
-A aplicação está disponível online nos seguintes endereços:
+Quem joga costuma ter dificuldade para descobrir jogos gratuitos e para lembrar quais já testou e o que achou deles.
+O GGHub resolve isso com um catálogo de jogos free-to-play e uma lista pessoal de favoritos, com nota e comentário.
 
-- **Frontend:** https://gghub-frontend.onrender.com
-- **Backend:** https://gghub-backend.onrender.com/api/
-- **Repositório:** https://github.com/rssnt/GGHub
+**Funcionalidades**
+- Cadastro e login de usuários (autenticação por JWT)
+- Busca e detalhes de jogos no catálogo
+- Favoritar jogos, avaliar (nota e comentário), editar e remover favoritos
+- Cada usuário acessa apenas os próprios favoritos
 
-> Como os serviços utilizam o plano gratuito do Render, o primeiro acesso pode levar alguns segundos enquanto o servidor é iniciado.
+## 2. Arquitetura
 
-## Funcionalidades
-
-- Cadastro de usuários
-- Login e logout
-- Catálogo de jogos gratuitos
-- Pesquisa de jogos pelo nome
-- Visualização dos detalhes de cada jogo
-- Adição de jogos aos favoritos
-- Listagem dos jogos favoritos do usuário
-- Remoção de jogos dos favoritos
-- Avaliação de jogos com nota de 0 a 5
-- Comentário pessoal sobre jogos favoritos
-- Página de perfil do usuário
-- Exibição da quantidade de jogos favoritos
-- Persistência dos dados em banco SQLite
-- Comunicação assíncrona entre frontend e backend
-
-## CRUD implementado
-
-O CRUD foi implementado utilizando a lista de jogos favoritos.
-
-- **Create:** adicionar um jogo aos favoritos
-- **Read:** consultar os favoritos do usuário
-- **Update:** alterar a nota e o comentário de um favorito
-- **Delete:** remover um jogo dos favoritos
-
-## Tecnologias utilizadas
-
-### Frontend
-
-- React
-- Vite
-- React Router DOM
-- Axios
-- JavaScript
-- HTML
-- CSS
-
-### Backend
-
-- Python
-- Django
-- Django REST Framework
-- Django CORS Headers
-- SQLite
-
-### API externa
-
-- FreeToGame API
-
-## Arquitetura do projeto
-
-O GGHub foi dividido em duas partes principais:
-
-- **Frontend:** aplicação React responsável pela interface e interação com o usuário
-- **Backend:** API REST desenvolvida com Django REST Framework
-
-O frontend se comunica com o backend por meio de requisições HTTP utilizando Axios.
-
-O backend também armazena os dados dos usuários, favoritos, notas e comentários no banco SQLite.
-
-## Estrutura do projeto
-
-```text
-GGHub/
-├── backend/
-│   ├── settings.py
-│   ├── urls.py
-│   ├── wsgi.py
-│   └── asgi.py
-│
-├── core/
-│   ├── migrations/
-│   ├── models.py
-│   ├── serializers.py
-│   ├── urls.py
-│   └── views.py
-│
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── pages/
-│   │   ├── services/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   └── main.jsx
-│   │
-│   ├── package.json
-│   └── vite.config.js
-│
-├── manage.py
-├── requirements.txt
-├── README.md
-└── .gitignore
+```mermaid
+flowchart LR
+  U["Navegador"] --> G["Gateway nginx :80"]
+  G --> FE["frontend (React + nginx)"]
+  G -->|"/api/auth/"| A["auth-service (Django)"]
+  G -->|"/api/favorites/ (round-robin)"| F1["favorites-service #1"]
+  G -->|"/api/favorites/ (round-robin)"| F2["favorites-service #2"]
+  A --> DB[("PostgreSQL: auth_db e favorites_db")]
+  F1 --> DB
+  F2 --> DB
+  P["Prometheus"] -.->|"scrape /metrics"| A
+  P -.-> F1
+  P -.-> F2
+  P -.-> C["cAdvisor"]
+  GR["Grafana"] --> P
 ```
 
-## Pré-requisitos
+### Componentes
 
-Para executar o projeto, é necessário ter instalado:
+| Componente | Tecnologia | Função |
+|---|---|---|
+| gateway | nginx | Ponto de entrada único (porta 80). Roteia `/` para o frontend, `/api/auth/` para o auth e `/api/favorites/` para o favorites |
+| frontend | React (Vite) servido por nginx | Interface do usuário; chama a API por caminho relativo `/api` |
+| auth-service | Django REST + gunicorn | Cadastro, login e emissão do JWT (HS256, expira em 1h) |
+| favorites-service (2 réplicas) | Django REST + gunicorn | CRUD de favoritos; valida o JWT e usa o `user_id` do token |
+| db | PostgreSQL 16 | Um container com dois bancos, um por serviço (`auth_db` e `favorites_db`) |
+| prometheus | Prometheus | Coleta métricas dos serviços e dos containers a cada 15 s |
+| grafana | Grafana | Dashboard provisionado automaticamente |
+| cadvisor | cAdvisor | Métricas de CPU e memória por container |
 
-- Python 3
-- Node.js
-- npm
-- Git
+### Fluxos principais
+1. **Cadastro/login:** navegador → gateway → auth-service → `auth_db`. O login devolve um JWT, que o frontend guarda.
+2. **Favoritar:** navegador (com `Authorization: Bearer <jwt>`) → gateway → uma das réplicas do favorites-service → `favorites_db`. O serviço valida o token e grava o favorito para o `user_id` do token.
+3. **Observabilidade:** o Prometheus coleta `/metrics` de cada instância (descoberta por DNS do Docker); o Grafana consulta o Prometheus.
 
-## Como executar o projeto
+## 3. Alta disponibilidade e escalabilidade
 
-### 1. Clonar o repositório
+- **Réplicas:** o favorites-service roda com 2 instâncias atrás do gateway. Os serviços são *stateless* (a sessão está no JWT, o estado está no banco), então qualquer réplica atende qualquer requisição.
+- **Balanceamento e tolerância a falha:** o nginx usa o DNS interno do Docker (`resolver 127.0.0.11 valid=5s`) e reavalia os endereços periodicamente. Se uma réplica cai, as demais continuam atendendo e a réplica que volta é reincorporada sem reiniciar o gateway.
+- **Teste realizado:** com `docker stop` em uma das réplicas do favorites-service, a aplicação continuou funcionando; o Prometheus passou a mostrar a instância com `up = 0`.
+- **Escalabilidade horizontal:** `docker compose up -d --scale favorites-service=3` adiciona instâncias sem mudar código.
+- **Dependência de saúde:** os serviços só sobem depois que o PostgreSQL está saudável (`healthcheck` + `depends_on`).
+- **Evolução para produção:** em Kubernetes, o mesmo desenho vira Deployments com HPA e Services; o PostgreSQL seria gerenciado, com replicação e múltiplas zonas (ver seção 7).
+
+## 4. Monitoramento e observabilidade
+
+**Métricas**
+- `django-prometheus` em cada serviço expõe `/metrics` (não publicado pelo gateway; acessível só na rede interna).
+- O Prometheus coleta auth, favorites (cada réplica separadamente) e cAdvisor, a cada 15 s.
+- Dashboard **GGHub** no Grafana (provisionado em `monitoring/grafana/provisioning`): requisições por segundo, respostas por status, latência p95, réplicas no ar, CPU e memória por container.
+
+**Logs e eventos**
+- Os serviços (gunicorn) e o gateway escrevem logs de acesso e erro no *stdout*; consulta com `docker compose logs <serviço>`.
+- Exemplo de evidência em `docs/logs.txt`.
+
+**Ferramentas:** Prometheus, Grafana, cAdvisor, django-prometheus.
+
+## 5. Como executar
+
+Requisitos: Docker e Docker Compose.
 
 ```bash
-git clone URL_DO_REPOSITORIO
+cp .env.example .env
+docker compose up -d --build
+docker compose ps
 ```
 
-Entre na pasta do projeto:
+| Serviço | URL |
+|---|---|
+| Aplicação | http://localhost |
+| Prometheus | http://localhost:9090 |
+| Grafana | http://localhost:3000 (usuário e senha em `.env`) |
 
-```bash
-cd GGHub
+Teste rápido: `curl localhost/api/auth/health/` e `curl localhost/api/favorites/health/`.
+
+> A validação foi feita no GitHub Codespaces (Docker Engine em Linux).
+
+## 6. Evidências
+
+- Dashboard do Grafana: `docs/img/grafana-dashboard.png`
+- Targets do Prometheus (todos UP): `docs/img/prometheus-targets.png`
+- Logs da aplicação: `docs/logs.txt`
+
+![Dashboard](docs/img/grafana-dashboard.png)
+![Targets](docs/img/prometheus-targets.png)
+
+## 7. Limitações e próximos passos
+
+- O PostgreSQL é uma instância única (ponto único de falha). Em produção: banco gerenciado com replicação e failover.
+- O gateway também é uma instância única; em nuvem, seria um balanceador gerenciado.
+- Logs ainda não são centralizados; o próximo passo é Loki + Promtail no Grafana.
+- Sem IaC nesta entrega (item opcional do enunciado).
+- O `JWT_SECRET` do `.env.example` é só para desenvolvimento.
+
+## 8. Estrutura do repositório
+
+```
+services/auth/         microsserviço de autenticação
+services/favorites/    microsserviço de favoritos
+frontend/              interface React
+gateway/               nginx (gateway e balanceador)
+db/init.sql            criação dos bancos auth_db e favorites_db
+monitoring/            Prometheus e provisioning do Grafana
+docs/                  RACI, imagens e logs
+docker-compose.yml     orquestração
 ```
 
-## Executando o backend
-
-### 2. Criar o ambiente virtual
-
-No Windows:
-
-```powershell
-python -m venv .venv
-```
-
-### 3. Ativar o ambiente virtual
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-Quando o ambiente estiver ativo, deverá aparecer algo parecido com:
-
-```text
-(.venv) PS C:\caminho\para\GGHub>
-```
-
-### 4. Instalar as dependências do backend
-
-```powershell
-pip install -r requirements.txt
-```
-
-### 5. Executar as migrações
-
-```powershell
-python manage.py migrate
-```
-
-### 6. Iniciar o servidor Django
-
-```powershell
-python manage.py runserver
-```
-
-O backend ficará disponível em:
-
-```text
-http://127.0.0.1:8000/
-```
-
-A API ficará disponível em:
-
-```text
-http://127.0.0.1:8000/api/
-```
-
-## Executando o frontend
-
-Abra um segundo terminal e entre na pasta do frontend:
-
-```powershell
-cd frontend
-```
-
-### 7. Instalar as dependências do frontend
-
-```powershell
-npm install
-```
-
-### 8. Iniciar o frontend
-
-```powershell
-npm run dev
-```
-
-A aplicação ficará disponível em:
-
-```text
-http://localhost:5173/
-```
-
-## Rotas do frontend
-
-```text
-/             Página inicial
-/login        Página de login
-/register     Página de cadastro
-/favorites    Página de favoritos
-/profile      Página de perfil
-/game/:id     Página de detalhes do jogo
-```
-
-## Rotas principais da API
-
-### Verificar funcionamento da API
-
-```http
-GET /api/
-```
-
-### Cadastrar usuário
-
-```http
-POST /api/register/
-```
-
-Exemplo de corpo da requisição:
-
-```json
-{
-  "username": "usuario",
-  "email": "usuario@email.com",
-  "password": "senha123"
-}
-```
-
-### Realizar login
-
-```http
-POST /api/login/
-```
-
-Exemplo de corpo da requisição:
-
-```json
-{
-  "username": "usuario",
-  "password": "senha123"
-}
-```
-
-### Listar favoritos
-
-```http
-GET /api/favorites/?user_id=1
-```
-
-### Adicionar favorito
-
-```http
-POST /api/favorites/add/
-```
-
-Exemplo de corpo da requisição:
-
-```json
-{
-  "user": 1,
-  "game_id": 516,
-  "game_title": "Nome do jogo",
-  "thumbnail": "https://exemplo.com/imagem.jpg",
-  "genre": "Shooter",
-  "platform": "PC (Windows)"
-}
-```
-
-### Atualizar avaliação de um favorito
-
-```http
-PATCH /api/favorites/1/update/
-```
-
-Exemplo de corpo da requisição:
-
-```json
-{
-  "rating": 5,
-  "comment": "Gostei bastante deste jogo."
-}
-```
-
-### Remover favorito
-
-```http
-DELETE /api/favorites/1/
-```
-
-## Banco de dados
-
-O projeto utiliza o banco de dados SQLite.
-
-As principais informações armazenadas são:
-
-- Usuários cadastrados
-- Jogos favoritos
-- Nota dada pelo usuário
-- Comentário sobre o jogo
-- Data de criação do favorito
-
-## API externa
-
-O catálogo de jogos é carregado utilizando a API pública FreeToGame.
-
-A API fornece informações como:
-
-- Nome do jogo
-- Imagem
-- Gênero
-- Plataforma
-- Desenvolvedora
-- Publicadora
-- Data de lançamento
-- Descrição
-- Link oficial do jogo
-
-## Componentes React
-
-O frontend foi organizado utilizando componentes reutilizáveis.
-
-Alguns dos principais componentes são:
-
-- `Navbar`
-- `Footer`
-- `GameCard`
-- `FavoriteEditor`
-
-As páginas também foram separadas em componentes próprios:
-
-- `Home`
-- `Login`
-- `Register`
-- `Favorites`
-- `Profile`
-- `GameDetails`
-
-## Serviços do frontend
-
-As requisições HTTP foram organizadas em arquivos de serviço.
-
-```text
-src/services/
-├── authService.js
-├── backendApi.js
-├── favoritesApi.js
-└── gamesApi.js
-```
-
-- `authService.js`: cadastro, login, logout e recuperação do usuário
-- `backendApi.js`: configuração do Axios para o backend Django
-- `favoritesApi.js`: operações de CRUD dos favoritos
-- `gamesApi.js`: comunicação com a API FreeToGame
-
-## Validação do projeto
-
-### Verificar o backend
-
-Na pasta principal do projeto:
-
-```powershell
-python manage.py check
-```
-
-Resultado esperado:
-
-```text
-System check identified no issues (0 silenced).
-```
-
-### Verificar o frontend
-
-Na pasta `frontend`:
-
-```powershell
-npm run lint
-```
-
-Para gerar a versão de produção:
-
-```powershell
-npm run build
-```
-
-A versão compilada será criada na pasta:
-
-```text
-frontend/dist
-```
-
-## Fluxo principal do sistema
-
-1. O usuário cria uma conta
-2. O usuário realiza login
-3. O sistema carrega os jogos da API FreeToGame
-4. O usuário pesquisa ou visualiza os jogos disponíveis
-5. O usuário abre os detalhes de um jogo
-6. O usuário adiciona o jogo aos favoritos
-7. O favorito é salvo no backend Django
-8. O usuário acessa a página de favoritos
-9. O usuário adiciona uma nota e um comentário
-10. A avaliação é salva no banco SQLite
-11. O usuário pode editar a avaliação ou remover o favorito
-
-## Conceitos aplicados
-
-Durante o desenvolvimento foram utilizados os seguintes conceitos:
-
-- Desenvolvimento Full Stack
-- Componentização com React
-- Rotas com React Router
-- Gerenciamento de estado com React Hooks
-- Consumo de API pública
-- Requisições assíncronas
-- API REST
-- Serialização de dados
-- CRUD
-- Persistência em banco de dados
-- Integração entre frontend e backend
-- Controle de versão com Git e GitHub
-
-## Melhorias futuras
-
-Algumas funcionalidades que podem ser adicionadas futuramente:
-
-- Autenticação utilizando tokens
-- Recuperação de senha
-- Edição dos dados do perfil
-- Filtros por gênero e plataforma
-- Paginação do catálogo
-- Lista de jogos concluídos
-- Lista de jogos que o usuário deseja jogar
-- Avaliações públicas
-- Comentários entre usuários
-- Painel administrativo personalizado
-- Testes automatizados
-
-## Autor
-
-Projeto acadêmico desenvolvido para as disciplinas de **Frameworks** e **Desenvolvimento Full Stack**.
-
-**Aluno:** Rafael de Souza Santos  
-**Curso:** Análise e Desenvolvimento de Sistemas  
-**Instituição:** Senac RS
+RACI da equipe: [docs/RACI.md](docs/RACI.md)
